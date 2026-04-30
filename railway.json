@@ -1,0 +1,21 @@
+{
+  "name": "inventory-management-system",
+  "description": "Inventory Management System - Lab Listrik",
+  "keywords": ["python", "flask", "postgresql"],
+  "repository": "https://github.com/riantiapriliani531/inventory-management-system-main",
+  "env": {
+    "FLASK_ENV": {
+      "description": "Flask environment",
+      "value": "production"
+    },
+    "SECRET_KEY": {
+      "description": "Secret key for Flask session",
+      "generator": "secret"
+    }
+  },
+  "buildpacks": [
+    {
+      "url": "heroku/python"
+    }
+  ]
+}
