@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Anggota</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <style>
+        body {
+            background: linear-gradient(135deg, #0b5fa5, #0b5fa5, #0b5fa5);
+            font-family: 'roboto', sans-serif;
+            color: white;
+            margin: 0;
+        }
+
+        nav {
+            background: rgba(0,0,0,0.3);
+            padding: 14px;
+            display:flex;
+            justify-content: center;
+            
+        }
+
+        nav a {
+            color: white;
+            margin: 0 18px;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 16px;
+        }
+
+        .card {
+            background: white;
+            color: black;
+            padding: 10px;
+            margin: 10px;
+            border-radius: 10px;
+            width: 200px;
+            text-align: center;
+            display: inline-block;
+        }
+
+        .foto {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+<nav style="background:#0b5fa5;; padding:15px; color:white; display:flex; justify-content:space-between;">
+     <div style="text-align: right;"></div>
+
+    <div>
+        <a href="/beranda" style="color:white; margin:0 10px; text-decoration:none;">Beranda</a>
+        <a href="/pesan" style="color:white; margin:0 10px; text-decoration:none;">Pesan Kalab</a>
+        <a href="/anggota" style="color:white; margin:0 10px; text-decoration:none;">Anggota</a>
+        <a href="/inventori" style="color:white; margin:0 10px; text-decoration:none;">Inventori</a>
+    </div>
+
+</nav>
+
+
+<div style="text-align: center;">
+    <h1>Anggota Lab</h1>
+
+    <div class="grid">
+
+        <div class="card">
+            <img src="{{ url_for('static', filename='img/orang1.jpg') }}">
+            <p>Nama: Pak adil</p>
+        </div>
+
+        <div class="card">
+            <img src="{{ url_for('static', filename='img/orang2.jpg') }}">
+            <p>Nama: Pak cerry</p>
+        </div>
+
+        <div class="card">
+            <img src="{{ url_for('static', filename='img/orang3.jpg') }}">
+            <p>Nama: Bu Evi</p>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>

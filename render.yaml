@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: inventory-system
+    env: python
+    region: singapore
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn test:app
+    envVars:
+      - key: FLASK_ENV
+        value: production
+      - key: SECRET_KEY
+        generateValue: true
+      - key: PYTHON_VERSION
+        value: "3.11.0"
+databases:
+  - name: inventory-db
+    engine: postgresql
+    plan: free
+    region: singapore
